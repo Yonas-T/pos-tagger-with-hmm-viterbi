@@ -1,0 +1,12 @@
+{
+ "alpha": 0.01,
+ "k": 1,
+ "unk_mode": "classes",
+ "val_acc": 0.8371835150619109,
+ "chosen_on": "validation",
+ "best_single_unk": {
+  "alpha": 0.01,
+  "k": 1,
+  "val_acc": 0.7877471816669747
+ }
+}

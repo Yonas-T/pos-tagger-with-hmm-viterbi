@@ -1,0 +1,38 @@
+"""Short descriptions of the WIC tagset (used by the tagger tools and the report).
+
+WIC marks attached prepositions/conjunctions on the host word: P = with preposition,
+C = with conjunction, PC = with both (e.g. NP = noun with preposition, የ/በ/ለ/ከ + noun).
+"""
+TAG_INFO = {
+    "N": "noun",
+    "NP": "noun + preposition",
+    "NC": "noun + conjunction",
+    "NPC": "noun + preposition + conjunction",
+    "V": "verb",
+    "VP": "verb + preposition",
+    "VC": "verb + conjunction",
+    "VPC": "verb + preposition + conjunction",
+    "VN": "verbal noun",
+    "VREL": "relative verb",
+    "AUX": "auxiliary verb",
+    "ADJ": "adjective",
+    "ADJP": "adjective + preposition",
+    "ADJC": "adjective + conjunction",
+    "ADJPC": "adjective + preposition + conjunction",
+    "ADV": "adverb",
+    "PRON": "pronoun",
+    "PRONP": "pronoun + preposition",
+    "PRONC": "pronoun + conjunction",
+    "PRONPC": "pronoun + preposition + conjunction",
+    "PREP": "preposition",
+    "PREPC": "preposition + conjunction",
+    "CONJ": "conjunction",
+    "NUMCR": "cardinal number",
+    "NUMOR": "ordinal number",
+    "NUMP": "number + preposition",
+    "NUMC": "number + conjunction",
+    "NUMPC": "number + preposition + conjunction",
+    "INT": "interjection",
+    "PUNC": "punctuation",
+    "UNC": "unclassified",
+}

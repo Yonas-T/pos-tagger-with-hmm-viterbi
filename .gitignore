@@ -1,0 +1,14 @@
+data/raw/
+__pycache__/
+.venv/
+.DS_Store
+report/*.aux
+report/*.log
+report/*.toc
+report/*.lof
+report/*.lot
+report/*.out
+
+deliverables/
+outputs/
+report/
