@@ -33,7 +33,7 @@ python src/tokenize_am.py      # tokeniser demo
 
 Settings (seed, split shares, normalisation switches) live in `src/config.py`.
 
-## Tagger tool (Phase 4)
+## Tagger tool
 
 Both tools load the saved model from `models/` (no retraining), tokenise input with the same rules as
 the training corpus, run Viterbi and mark words not in the training vocabulary.
@@ -53,7 +53,7 @@ python src/tagger_gui.py                                  # opens http://127.0.0
 In the CLI, `*` marks an unknown word and shows its `<UNK>` class; in the GUI it has a dashed red border
 (hover for the class).
 
-## GPAC (Phase 6)
+## GPAC Demo
 
 ```bash
 python src/gpac.py               # application: sample 600 sentences, tag them, unknown-word report,
